@@ -1,0 +1,10 @@
+<extension>
+  <information>
+    <name>Weather Display</name>
+    <version>1.0</version>
+    <id>weather</id>
+  </information>
+  <menus>
+    <menu type="json">menu.json</menu>
+  </menus>
+</extension>

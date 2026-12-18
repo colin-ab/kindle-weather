@@ -9,8 +9,8 @@ from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageFont
 
 # ---- Edit these ----
-PLACE = "Penton Mewsey"
-LAT, LON = 51.23, -1.52
+PLACE = "Thatcham"
+LAT, LON = 51.401378, -1.253866
 TZ = "Europe/London"
 # --------------------
 W, H = 600, 800
